@@ -1,0 +1,252 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkyCast - Weather App</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="weather-background" id="weatherBackground">
+
+        <div class="sun-animation">
+            <div class="sun-rays"></div>
+            <div class="sun"></div>
+        </div>
+
+        <div class="cloud-animation">
+            <div class="cloud cloud-one"></div>
+            <div class="cloud cloud-two"></div>
+            <div class="cloud cloud-three"></div>
+            <div class="cloud cloud-four"></div>
+        </div>
+
+        <div class="rain-animation" id="rainAnimation"></div>
+
+        <div class="snow-animation" id="snowAnimation"></div>
+
+    </div>
+
+
+    <main class="app-shell">
+        
+<div class="weather-dog" id="weatherDog">
+    <div class="dog-weather-effect" id="dogWeatherEffect">☀️</div>
+
+    <div class="dog-character" id="dogCharacter">
+        🐶
+    </div>
+
+    <div class="dog-message" id="dogMessage">
+        What a lovely day!
+    </div>
+</div>
+        <header class="topbar">
+
+            <a class="brand" href="#">
+                <span class="brand-mark">☼</span>
+                <span>skycast</span>
+            </a>
+
+            <span class="live-label">
+                <span class="live-dot"></span>
+                LIVE WEATHER
+            </span>
+
+        </header>
+
+        <section class="hero">
+
+            <p class="eyebrow">WEATHER AT A GLANCE</p>
+
+            <h1>
+                Every day,
+                <span>made clearer.</span>
+            </h1>
+
+            <p class="subtitle">
+                Find the weather conditions wherever you are.
+            </p>
+
+
+      
+<form class="search-form" id="searchForm">
+
+    <span class="search-icon">⌕</span>
+
+    <label class="sr-only" for="cityInput">
+        Enter a city or location
+    </label>
+
+    <input
+        id="cityInput"
+        type="text"
+        placeholder="Enter city or location..."
+        autocomplete="off"
+        required
+    >
+
+    <button id="searchButton" type="submit">
+        Search →
+    </button>
+
+    <div id="suggestions" class="suggestions"></div>
+
+</form>
+
+
+            <p class="search-hint">
+                Try a city name, for example: Delhi, Mumbai, London
+            </p>
+
+        </section>
+        <section class="weather-section" aria-live="polite">
+
+            <div id="message" class="message">
+                Search for a location to see its current weather.
+            </div>
+
+
+            <article class="weather-card" id="weatherCard" hidden>
+
+                <div class="weather-heading">
+
+                    <div>
+
+                        <p class="eyebrow">CURRENT WEATHER</p>
+
+                        <h2 id="locationName">—</h2>
+
+                        <p class="date-line" id="localDate">
+                            —
+                        </p>
+
+                    </div>
+
+
+                    <div class="condition-block">
+
+                        <img id="conditionIcon" src="" alt="">
+
+                        <span id="conditionText">—</span>
+
+                    </div>
+
+                </div>
+
+                <div class="temperature-row">
+
+                    <div class="temperature">
+
+                        <span id="temperature">--</span>
+
+                        <sup>°C</sup>
+
+                    </div>
+
+                    <p class="feels-like">
+
+                        Feels like
+
+                        <strong id="feelsLike">--°C</strong>
+
+                    </p>
+
+                </div>
+
+                <div class="metrics">
+
+                    <!-- Wind -->
+                    <div class="metric">
+
+                        <div class="metric-icon wind-icon">
+                            ↗
+                        </div>
+
+                        <div>
+
+                            <p>Wind speed</p>
+
+                            <strong id="windSpeed">
+                                -- <small>km/h</small>
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="metric">
+
+                        <div class="metric-icon humidity-icon">
+                            ◉
+                        </div>
+
+                        <div>
+
+                            <p>Humidity</p>
+
+                            <strong id="humidity">
+                                --<small>%</small>
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                    <div class="metric">
+
+                        <div class="metric-icon uv-icon">
+                            ☼
+                        </div>
+
+                        <div>
+
+                            <p>UV index</p>
+
+                            <strong id="uvIndex">--</strong>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <p class="updated-line" id="updatedAt">
+                    —
+                </p>
+
+            </article>
+
+        </section>
+
+        <footer>
+
+            <span>SkyCast</span>
+
+            <span>
+                Weather information powered by WeatherAPI.com
+            </span>
+
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
